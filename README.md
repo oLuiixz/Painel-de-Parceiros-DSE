@@ -1,1 +1,1 @@
-# Painel-de-Parceiros-DSE
+# Painel de Parceiros DSE - Projeto pronto para deploy na Vercel
